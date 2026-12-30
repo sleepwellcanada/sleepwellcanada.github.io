@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visiter un logement en pensant à votre sommeil</title>
+<meta name="description" content="Une liste à cocher pour la visite : bruit, lumière, chaleur, voisinage. Avec un pointage simple pour comparer deux logements.">
+<style>body{margin:0;background:#faf8f4;color:#23242a;font:18px/1.65 Georgia,serif}main{max-width:720px;margin:0 auto;padding:48px 22px 80px}h1{font-size:2.1em;line-height:1.2;margin:0 0 .6em}h2{font-size:1.35em;margin:1.8em 0 .4em}a{color:#8a4a08}table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.95em}td,th{border-bottom:1px solid #ddd5c6;padding:9px 8px;text-align:left;vertical-align:top}.box{background:#fff;border:1px solid #e4dccd;border-radius:10px;padding:20px 22px;margin:1.4em 0}label{display:block;margin:.6em 0}input,select,button{font:inherit;padding:7px 10px;border:1px solid #bdb29c;border-radius:6px;background:#fff}footer{margin-top:3em;font-size:.85em;color:#5d5a52}@media print{.noprint{display:none}body{background:#fff}}</style>
+</head>
+<body>
+<main>
+<h1>Visiter un logement en pensant à votre sommeil</h1>
+<p>On regarde souvent la cuisine en premier et la chambre en dernier. Pourtant, vous y passerez près du tiers de la journée. Cette liste vous aide à vérifier la chambre avant de signer. Elle est faite par Sleep Well Canada avec <a href="https://integralhealth.com/fr">Integral Health Science</a>, une entreprise de santé naturelle de la ville de Québec.</p>
+<h2>À quelle heure visiter</h2><p>Visitez une fois le jour et passez devant l'immeuble une fois le soir. Le jour montre la lumière. Le soir montre le bruit, le stationnement et les voisins.</p>
+<div class="box"><h2 style="margin-top:0">La liste à cocher</h2><div id="l"></div><p id="s" aria-live="polite"></p><button class="noprint" onclick="print()">Imprimer la liste</button></div>
+<h2>Les questions à poser au propriétaire</h2><table><tr><th>Question</th><th>Pourquoi</th></tr><tr><td>Qui contrôle le chauffage de la chambre?</td><td>Une chambre fraîche est plus facile à garder si le thermostat est à vous.</td></tr><tr><td>Qu'y a-t-il au-dessus et à côté de la chambre?</td><td>Une salle de lavage ou un ascenseur s'entend la nuit.</td></tr><tr><td>Peut-on poser une tringle ou un store?</td><td>Vous pourrez bloquer la lumière de la rue.</td></tr><tr><td>Y a-t-il des travaux prévus?</td><td>Un chantier tôt le matin change tout.</td></tr></table>
+<h2>Ce qui se corrige et ce qui ne se corrige pas</h2><p>La lumière se corrige avec des rideaux épais. Un plancher qui craque se corrige un peu avec un tapis. Le bruit d'une artère ou d'un bar ne se corrige presque pas. Donnez plus de poids à ce que vous ne pourrez pas changer.</p><footer>Sleep Well Canada travaille avec Integral Health Science. Ce texte donne de l'information générale. Ce n'est pas un avis médical. Sources : Directives canadiennes en matière de mouvement sur 24 heures (csepguidelines.ca), Agence de la santé publique du Canada.</footer>
+<script>const Q=['La chambre ne donne pas sur une rue passante','La fenêtre ferme bien et ne siffle pas','La fenêtre s\'ouvre pour aérer','Aucun lampadaire en face de la fenêtre','Le lit entre sans toucher le calorifère','Pas de salle de lavage ni d\'ascenseur contre le mur','Le thermostat est dans le logement','Une prise loin du lit pour charger le téléphone','On peut poser des rideaux épais','Le voisinage est calme le soir'],l=document.getElementById('l');Q.forEach(q=>l.insertAdjacentHTML('beforeend','<label><input type="checkbox"> '+q+'</label>'));const c=()=>{const n=l.querySelectorAll(':checked').length;document.getElementById('s').textContent='Pointage : '+n+' sur '+Q.length+'. Comparez ce chiffre d\'un logement à l\'autre.'};l.addEventListener('input',c);c()</script>
+</main>
+</body>
+</html>
